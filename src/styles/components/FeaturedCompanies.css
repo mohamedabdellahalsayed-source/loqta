@@ -1,0 +1,264 @@
+/* ================= Featured Companies ================= */
+.featured-companies {
+  --fc-ink: #14213d;
+  --fc-muted: #7a8599;
+  --fc-line: #e5e9f0;
+  --fc-surface: #ffffff;
+  --fc-bg: #f6f8fb;
+  --fc-accent: #2f6fb3;
+  --fc-card: 168px;
+  --fc-gap: 16px;
+
+  width: 100%;
+  padding: 56px 0;
+  background: var(--fc-bg);
+  font-family: "Cairo", system-ui, sans-serif;
+}
+
+.featured-companies__container {
+  margin: 0 auto;
+  padding: 0 clamp(16px, 3vw, 56px);
+}
+
+/* Header */
+.featured-companies__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.featured-companies__title {
+  position: relative;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--fc-ink);
+  margin: 0;
+  padding-inline-start: 14px;
+}
+
+.featured-companies__title::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 50%;
+  width: 4px;
+  height: 22px;
+  transform: translateY(-50%);
+  border-radius: 4px;
+  background: var(--fc-accent);
+}
+
+.featured-companies__controls {
+  display: flex;
+  gap: 10px;
+}
+
+.featured-companies__arrow {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  background: var(--fc-surface);
+  border: 1px solid var(--fc-line);
+  border-radius: 50%;
+  color: var(--fc-ink);
+  font-size: 12px;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(20, 33, 61, 0.04);
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.featured-companies__arrow:hover:not(:disabled) {
+  background: var(--fc-ink);
+  border-color: var(--fc-ink);
+  color: #fff;
+}
+
+.featured-companies__arrow:disabled {
+  opacity: 0.4;
+  color: var(--fc-muted);
+  cursor: default;
+  box-shadow: none;
+}
+
+.featured-companies__arrow:focus-visible,
+.featured-companies__card:focus-visible {
+  outline: 2px solid var(--fc-accent);
+  outline-offset: 2px;
+}
+
+/* Slider */
+.featured-companies__slider {
+  position: relative;
+  /* تعويض الـ padding الرأسي بتاع الـ track عشان الظل ما يتقصش */
+  margin: -8px 0 -18px;
+  /* تلاشي ناعم على الأطراف بدل القص الحاد */
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #000 28px,
+    #000 calc(100% - 28px),
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #000 28px,
+    #000 calc(100% - 28px),
+    transparent 100%
+  );
+}
+
+/* الـ track بقى هو الـ scroller (سحب بالصباع + snap) */
+.featured-companies__track {
+  display: flex;
+  gap: var(--fc-gap);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 28px;
+  padding: 8px 28px 18px;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.featured-companies__track::-webkit-scrollbar {
+  display: none;
+}
+
+/* Card */
+.featured-companies__card {
+  flex: 0 0 var(--fc-card);
+  width: var(--fc-card);
+  min-width: 0;
+  scroll-snap-align: start;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 26px 14px 22px;
+  background: var(--fc-surface);
+  border-radius: 16px;
+  text-decoration: none;
+  box-shadow: 0 1px 2px rgba(20, 33, 61, 0.04);
+  transition:
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.featured-companies__card:hover {
+  box-shadow: 0 8px 22px rgba(20, 33, 61, 0.08);
+  transform: translateY(-2px);
+}
+
+/* Logo */
+.featured-companies__logo {
+  position: relative;
+  width: 84px;
+  height: 84px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: var(--fc-surface);
+  border: 1px solid var(--fc-line);
+  border-radius: 50%;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+.featured-companies__logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
+/* Badge */
+.featured-companies__verified {
+  position: absolute;
+  bottom: -2px;
+  inset-inline-end: -2px;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  background: var(--fc-surface);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--fc-line);
+}
+
+.featured-companies__verified i {
+  font-size: 16px;
+  color: var(--fc-accent);
+}
+
+/* Info */
+.featured-companies__info {
+  width: 100%;
+  text-align: center;
+}
+
+.featured-companies__name {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--fc-ink);
+  margin: 0 0 8px;
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.featured-companies__category {
+  display: inline-block;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 3px 12px;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--fc-muted);
+  background: var(--fc-bg);
+  border-radius: 999px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .featured-companies {
+    --fc-card: 148px;
+    --fc-gap: 12px;
+    padding: 36px 0;
+  }
+  .featured-companies__title {
+    font-size: 19px;
+  }
+  .featured-companies__card {
+    padding: 20px 10px 16px;
+    gap: 14px;
+  }
+  .featured-companies__logo {
+    width: 72px;
+    height: 72px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .featured-companies__card,
+  .featured-companies__arrow {
+    transition: none;
+  }
+  .featured-companies__card:hover {
+    transform: none;
+  }
+  .featured-companies__track {
+    scroll-behavior: auto;
+  }
+}

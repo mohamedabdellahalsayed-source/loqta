@@ -1,0 +1,360 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "laravel/laravel",
+    "type": "project",
+    "description": "The skeleton application for the Laravel framework.",
+    "keywords": [
+        "laravel",
+        "framework"
+    ],
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "laravel/framework": "^13.17",
+        "laravel/tinker": "^3.0",
+        "league/flysystem-aws-s3-v3": "~3.25"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.23",
+        "laravel/boost": "*",
+        "laravel/pail": "^1.2.5",
+        "laravel/pao": "^1.0.6",
+        "laravel/pint": "^1.27",
+        "mockery/mockery": "^1.6",
+        "nunomaduro/collision": "^8.6",
+        "phpunit/phpunit": "^12.5.12"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": [
+                "app/"
+            ],
+            "Database\\Factories\\": [
+                "database/factories/"
+            ],
+            "Database\\Seeders\\": [
+                "database/seeders/"
+            ],
+            "Illuminate\\": [
+                "vendor/laravel/framework/src/Illuminate/"
+            ],
+            "Illuminate\\Support\\": [
+                "vendor/laravel/framework/src/Illuminate/Macroable/",
+                "vendor/laravel/framework/src/Illuminate/Collections/",
+                "vendor/laravel/framework/src/Illuminate/Conditionable/",
+                "vendor/laravel/framework/src/Illuminate/Reflection/"
+            ],
+            "Brick\\Math\\": [
+                "vendor/brick/math/src/"
+            ],
+            "Carbon\\Doctrine\\": [
+                "vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/"
+            ],
+            "Dflydev\\DotAccessData\\": [
+                "vendor/dflydev/dot-access-data/src/"
+            ],
+            "Doctrine\\Inflector\\": [
+                "vendor/doctrine/inflector/src"
+            ],
+            "Doctrine\\Common\\Lexer\\": [
+                "vendor/doctrine/lexer/src"
+            ],
+            "Cron\\": [
+                "vendor/dragonmantank/cron-expression/src/Cron/"
+            ],
+            "Egulias\\EmailValidator\\": [
+                "vendor/egulias/email-validator/src"
+            ],
+            "Fruitcake\\Cors\\": [
+                "vendor/fruitcake/php-cors/src/"
+            ],
+            "GrahamCampbell\\ResultType\\": [
+                "vendor/graham-campbell/result-type/src/"
+            ],
+            "GuzzleHttp\\": [
+                "vendor/guzzlehttp/guzzle/src/"
+            ],
+            "GuzzleHttp\\Promise\\": [
+                "vendor/guzzlehttp/promises/src/"
+            ],
+            "GuzzleHttp\\Psr7\\": [
+                "vendor/guzzlehttp/psr7/src/"
+            ],
+            "GuzzleHttp\\UriTemplate\\": [
+                "vendor/guzzlehttp/uri-template/src"
+            ],
+            "Laravel\\Prompts\\": [
+                "vendor/laravel/prompts/src/"
+            ],
+            "Laravel\\SerializableClosure\\": [
+                "vendor/laravel/serializable-closure/src/"
+            ],
+            "Laravel\\Tinker\\": [
+                "vendor/laravel/tinker/src/"
+            ],
+            "League\\CommonMark\\": [
+                "vendor/league/commonmark/src"
+            ],
+            "League\\Config\\": [
+                "vendor/league/config/src"
+            ],
+            "League\\Flysystem\\": [
+                "vendor/league/flysystem/src"
+            ],
+            "League\\Flysystem\\Local\\": [
+                "vendor/league/flysystem-local/"
+            ],
+            "League\\MimeTypeDetection\\": [
+                "vendor/league/mime-type-detection/src"
+            ],
+            "League\\Uri\\": [
+                "vendor/league/uri/",
+                "vendor/league/uri-interfaces/"
+            ],
+            "Monolog\\": [
+                "vendor/monolog/monolog/src/Monolog"
+            ],
+            "Carbon\\": [
+                "vendor/nesbot/carbon/src/Carbon/"
+            ],
+            "Nette\\": [
+                "vendor/nette/schema/src",
+                "vendor/nette/utils/src"
+            ],
+            "PhpParser\\": [
+                "vendor/nikic/php-parser/lib/PhpParser"
+            ],
+            "Termwind\\": [
+                "vendor/nunomaduro/termwind/src/"
+            ],
+            "PhpOption\\": [
+                "vendor/phpoption/phpoption/src/PhpOption/"
+            ],
+            "Psr\\Clock\\": [
+                "vendor/psr/clock/src/"
+            ],
+            "Psr\\Container\\": [
+                "vendor/psr/container/src/"
+            ],
+            "Psr\\EventDispatcher\\": [
+                "vendor/psr/event-dispatcher/src/"
+            ],
+            "Psr\\Http\\Client\\": [
+                "vendor/psr/http-client/src/"
+            ],
+            "Psr\\Http\\Message\\": [
+                "vendor/psr/http-factory/src/",
+                "vendor/psr/http-message/src/"
+            ],
+            "Psr\\Log\\": [
+                "vendor/psr/log/src"
+            ],
+            "Psr\\SimpleCache\\": [
+                "vendor/psr/simple-cache/src/"
+            ],
+            "Psy\\": [
+                "vendor/psy/psysh/src/"
+            ],
+            "Ramsey\\Collection\\": [
+                "vendor/ramsey/collection/src/"
+            ],
+            "Ramsey\\Uuid\\": [
+                "vendor/ramsey/uuid/src/"
+            ],
+            "Symfony\\Component\\Clock\\": [
+                "vendor/symfony/clock/"
+            ],
+            "Symfony\\Component\\Console\\": [
+                "vendor/symfony/console/"
+            ],
+            "Symfony\\Component\\CssSelector\\": [
+                "vendor/symfony/css-selector/"
+            ],
+            "Symfony\\Component\\ErrorHandler\\": [
+                "vendor/symfony/error-handler/"
+            ],
+            "Symfony\\Component\\EventDispatcher\\": [
+                "vendor/symfony/event-dispatcher/"
+            ],
+            "Symfony\\Contracts\\EventDispatcher\\": [
+                "vendor/symfony/event-dispatcher-contracts/"
+            ],
+            "Symfony\\Component\\Finder\\": [
+                "vendor/symfony/finder/"
+            ],
+            "Symfony\\Component\\HttpFoundation\\": [
+                "vendor/symfony/http-foundation/"
+            ],
+            "Symfony\\Component\\HttpKernel\\": [
+                "vendor/symfony/http-kernel/"
+            ],
+            "Symfony\\Component\\Mailer\\": [
+                "vendor/symfony/mailer/"
+            ],
+            "Symfony\\Component\\Mime\\": [
+                "vendor/symfony/mime/"
+            ],
+            "Symfony\\Polyfill\\Ctype\\": [
+                "vendor/symfony/polyfill-ctype/"
+            ],
+            "Symfony\\Polyfill\\Intl\\Grapheme\\": [
+                "vendor/symfony/polyfill-intl-grapheme/"
+            ],
+            "Symfony\\Polyfill\\Intl\\Idn\\": [
+                "vendor/symfony/polyfill-intl-idn/"
+            ],
+            "Symfony\\Polyfill\\Intl\\Normalizer\\": [
+                "vendor/symfony/polyfill-intl-normalizer/"
+            ],
+            "Symfony\\Polyfill\\Mbstring\\": [
+                "vendor/symfony/polyfill-mbstring/"
+            ],
+            "Symfony\\Polyfill\\Php80\\": [
+                "vendor/symfony/polyfill-php80/"
+            ],
+            "Symfony\\Polyfill\\Php82\\": [
+                "vendor/symfony/polyfill-php82/"
+            ],
+            "Symfony\\Polyfill\\Php83\\": [
+                "vendor/symfony/polyfill-php83/"
+            ],
+            "Symfony\\Polyfill\\Php84\\": [
+                "vendor/symfony/polyfill-php84/"
+            ],
+            "Symfony\\Polyfill\\Php85\\": [
+                "vendor/symfony/polyfill-php85/"
+            ],
+            "Symfony\\Polyfill\\Php86\\": [
+                "vendor/symfony/polyfill-php86/"
+            ],
+            "Symfony\\Polyfill\\Time\\": [
+                "vendor/symfony/polyfill-time/"
+            ],
+            "Symfony\\Polyfill\\Uuid\\": [
+                "vendor/symfony/polyfill-uuid/"
+            ],
+            "Symfony\\Component\\Process\\": [
+                "vendor/symfony/process/"
+            ],
+            "Symfony\\Component\\Routing\\": [
+                "vendor/symfony/routing/"
+            ],
+            "Symfony\\Contracts\\Service\\": [
+                "vendor/symfony/service-contracts/"
+            ],
+            "Symfony\\Component\\String\\": [
+                "vendor/symfony/string/"
+            ],
+            "Symfony\\Component\\Translation\\": [
+                "vendor/symfony/translation/"
+            ],
+            "Symfony\\Contracts\\Translation\\": [
+                "vendor/symfony/translation-contracts/"
+            ],
+            "Symfony\\Component\\Uid\\": [
+                "vendor/symfony/uid/"
+            ],
+            "Symfony\\Component\\VarDumper\\": [
+                "vendor/symfony/var-dumper/"
+            ],
+            "TijsVerkoyen\\CssToInlineStyles\\": [
+                "vendor/tijsverkoyen/css-to-inline-styles/src"
+            ],
+            "Dotenv\\": [
+                "vendor/vlucas/phpdotenv/src/"
+            ],
+            "voku\\": [
+                "vendor/voku/portable-ascii/src/voku/"
+            ]
+        },
+        "files": [
+            "vendor/laravel/framework/src/Illuminate/Collections/functions.php",
+            "vendor/laravel/framework/src/Illuminate/Collections/helpers.php",
+            "vendor/laravel/framework/src/Illuminate/Events/functions.php",
+            "vendor/laravel/framework/src/Illuminate/Filesystem/functions.php",
+            "vendor/laravel/framework/src/Illuminate/Foundation/helpers.php",
+            "vendor/laravel/framework/src/Illuminate/Log/functions.php",
+            "vendor/laravel/framework/src/Illuminate/Reflection/helpers.php",
+            "vendor/laravel/framework/src/Illuminate/Support/functions.php",
+            "vendor/laravel/framework/src/Illuminate/Support/helpers.php",
+            "vendor/laravel/prompts/src/helpers.php",
+            "vendor/nunomaduro/termwind/src/Functions.php",
+            "vendor/psy/psysh/src/functions.php",
+            "vendor/ramsey/uuid/src/functions.php",
+            "vendor/symfony/clock/Resources/now.php",
+            "vendor/symfony/deprecation-contracts/function.php",
+            "vendor/symfony/polyfill-ctype/bootstrap.php",
+            "vendor/symfony/polyfill-intl-grapheme/bootstrap.php",
+            "vendor/symfony/polyfill-intl-idn/bootstrap.php",
+            "vendor/symfony/polyfill-intl-normalizer/bootstrap.php",
+            "vendor/symfony/polyfill-mbstring/bootstrap.php",
+            "vendor/symfony/polyfill-php80/bootstrap.php",
+            "vendor/symfony/polyfill-php82/bootstrap.php",
+            "vendor/symfony/polyfill-php83/bootstrap.php",
+            "vendor/symfony/polyfill-php84/bootstrap.php",
+            "vendor/symfony/polyfill-php85/bootstrap.php",
+            "vendor/symfony/polyfill-php86/bootstrap.php",
+            "vendor/symfony/polyfill-uuid/bootstrap.php",
+            "vendor/symfony/string/Resources/functions.php",
+            "vendor/symfony/translation/Resources/functions.php",
+            "vendor/symfony/var-dumper/Resources/functions/dump.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "setup": [
+            "composer install",
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\"",
+            "@php artisan key:generate",
+            "@php artisan migrate --force",
+            "npm install --ignore-scripts",
+            "npm run build"
+        ],
+        "dev": [
+            "Composer\\Config::disableProcessTimeout",
+            "@php artisan dev"
+        ],
+        "test": [
+            "@php artisan config:clear --ansi @no_additional_args",
+            "@php artisan test"
+        ],
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-assets --ansi --force"
+        ],
+        "post-root-package-install": [
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi",
+            "@php -r \"file_exists('database/database.sqlite') || touch('database/database.sqlite');\"",
+            "@php artisan migrate --graceful --ansi"
+        ],
+        "pre-package-uninstall": [
+            "Illuminate\\Foundation\\ComposerScripts::prePackageUninstall"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

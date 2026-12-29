@@ -1,0 +1,16 @@
+.admin-footer-settings{margin:28px 0;padding:26px;border:1px solid #dce6f2;border-radius:18px;background:#fff;box-shadow:0 12px 30px #12396d0a;color:#102f68}
+.admin-footer-settings__header{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.admin-footer-settings__header p{margin:0 0 4px;color:#2585dc;font-size:12px;font-weight:800}
+.admin-footer-settings__header h2{margin:0;font-size:22px}
+.admin-footer-settings__header>i{display:grid;width:48px;height:48px;place-items:center;border-radius:14px;background:#eaf3ff;color:#2386dc;font-size:20px}
+.admin-footer-settings__hint{margin:12px 0 20px;color:#75849b;font-size:13px;line-height:1.8}
+.admin-footer-settings__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.admin-footer-settings__grid label{display:grid;gap:7px;min-width:0}
+.admin-footer-settings__grid label span{color:#385272;font-size:12px;font-weight:800}
+.admin-footer-settings__grid input{width:100%;height:42px;padding:0 12px;border:1px solid #d9e4f1;border-radius:10px;background:#fbfcfe;color:#102f68;font:inherit;font-size:13px;outline:0}
+.admin-footer-settings__grid input:focus{border-color:#2585dc;box-shadow:0 0 0 3px #2585dc1a}
+.admin-footer-settings form>button{min-height:42px;margin-top:18px;padding:0 20px;border:0;border-radius:10px;background:#0d3478;color:#fff;font:inherit;font-size:13px;font-weight:800;cursor:pointer}
+.admin-footer-settings form>button:disabled{opacity:.6;cursor:wait}
+.admin-footer-settings__message,.admin-footer-settings__loading{margin:14px 0;padding:11px 13px;border-radius:10px;font-size:13px}
+.admin-footer-settings__message.is-error{background:#fff0f0;color:#bd3434}.admin-footer-settings__message.is-success{background:#eaf8f0;color:#198650}.admin-footer-settings__loading{color:#6e8099;background:#f3f6fa}
+@media(max-width:800px){.admin-footer-settings__grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.admin-footer-settings{padding:18px}.admin-footer-settings__grid{grid-template-columns:1fr}}

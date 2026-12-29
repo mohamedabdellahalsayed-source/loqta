@@ -1,0 +1,198 @@
+.lf {
+  background: #0a2559;
+  color: #fff;
+  font-family: "Cairo", system-ui, sans-serif;
+  text-align: right;
+}
+.lf * {
+  box-sizing: border-box;
+}
+.lf a {
+  color: #c9d6f0;
+  text-decoration: none;
+}
+.lf a:hover {
+  color: #fff;
+}
+.lf a:focus-visible,
+.lf button:focus-visible {
+  outline: 2px solid #1aa7dd;
+  outline-offset: 2px;
+}
+.lf h4 {
+  margin: 0 0 16px;
+  font-size: 16px;
+  font-weight: 800;
+  color: #fff;
+}
+.lf p {
+  margin: 0;
+  color: #c9d6f0;
+}
+.lf-wrap {
+  margin: 0 auto;
+  padding-inline: 24px;
+}
+
+.lf-top {
+  width: 100%;
+  padding: 14px;
+  border: 0;
+  background: #163a7a;
+  color: #fff;
+  font:
+    700 14px "Cairo",
+    sans-serif;
+  cursor: pointer;
+}
+.lf-top:hover {
+  background: #1d4791;
+}
+
+.lf-quick {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+.lf-quick-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding-block: 24px;
+}
+.lf-quick a {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+}
+.lf-quick a:hover {
+  border-color: #ff9f1a;
+}
+.lf-quick i {
+  font-size: 26px;
+  color: #ff9f1a;
+}
+.lf-quick strong {
+  display: block;
+  font-size: 16px;
+  color: #fff;
+}
+.lf-quick small {
+  font-size: 13px;
+}
+
+.lf-main {
+  display: grid;
+  grid-template-columns: 1.6fr repeat(4, 1fr);
+  gap: 32px;
+  padding-block: 40px;
+}
+.lf-logo {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #fff;
+  border-radius: 10px;
+}
+.lf-logo img {
+  display: block;
+  height: 48px;
+}
+.lf .lf-desc {
+  margin: 16px 0;
+  font-size: 14px;
+  line-height: 1.9;
+}
+.lf .lf-contact {
+  display: block;
+  width: fit-content;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #fff;
+}
+.lf .lf-link {
+  display: block;
+  padding: 5px 0;
+  font-size: 14px;
+}
+
+.lf-row {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  align-items: center;
+  gap: 16px;
+  padding-block: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+.lf-row h4 {
+  margin: 0;
+}
+.lf-chips,
+.lf-pay,
+.lf-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.lf-chips a {
+  padding: 5px 14px;
+  font-size: 13px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+}
+.lf-chips a:hover {
+  background: #fff;
+  color: #0a2559;
+}
+.lf-pay span {
+  padding: 6px 16px;
+  background: #fff;
+  color: #0a2559;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.lf-bottom {
+  background: #061a40;
+}
+.lf-bottom-in {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-block: 18px;
+  font-size: 13px;
+}
+.lf-social a {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+}
+.lf-social a:hover {
+  background: #1aa7dd;
+}
+
+@media (max-width: 1000px) {
+  .lf-main {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .lf-main > div {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 700px) {
+  .lf-quick-grid {
+    grid-template-columns: 1fr;
+  }
+  .lf-main {
+    grid-template-columns: 1fr 1fr;
+  }
+  .lf-row {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,20 @@
+﻿/* ==========================================================
+   LAQTA Main Styles - Modular Structure
+   ========================================================== */
+
+/* Base Styles */
+@import './base/fonts.css';
+@import './base/variables.css';
+
+/* Layout Components */
+@import './layout/Header.css';
+@import './layout/Footer.css';
+
+/* Section Components */
+@import './components/HeroSection.css';
+@import './components/Modal.css';
+@import './components/FeaturedListings.css';
+@import './components/FeaturedCompanies.css';
+@import './components/LoadingScreen.css';
+@import './components/Auth.css';
+

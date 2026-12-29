@@ -1,0 +1,39 @@
+.admin-banners { margin-top: 24px; padding: 24px; border: 1px solid #e1e9f3; border-radius: 17px; background: #fff; box-shadow: 0 8px 26px rgba(24, 55, 96, .045); }
+.admin-banners__header { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 8px; }
+.admin-banners__header p { margin: 0 0 4px; color: #2879d1; font-size: 12px; font-weight: 800; }
+.admin-banners__header h2 { margin: 0; color: #15335f; font-size: 22px; }
+.admin-banners__header > span { padding: 7px 11px; border-radius: 99px; color: #315d92; background: #edf4fe; font-size: 12px; font-weight: 800; white-space: nowrap; }
+.admin-banners__hint { margin: 0 0 17px; color: #77879b; font-size: 12px; line-height: 1.7; }
+.admin-banners__form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; padding: 17px; border: 1px solid #e3eaf4; border-radius: 14px; background: #f8faff; }
+.admin-banners__form > label { display: grid; align-content: start; gap: 6px; color: #29496f; font-size: 12px; font-weight: 800; }
+.admin-banners__form input:not([type="file"]) { width: 100%; min-height: 42px; padding: 0 12px; border: 1px solid #d7e2f0; border-radius: 9px; background: #fff; color: #173969; font: inherit; font-size: 13px; }
+.admin-banners__form input:focus { outline: 3px solid rgba(42, 130, 216, .15); border-color: #3689d8; }
+.admin-banners__file { min-height: 72px; padding: 10px 12px; border: 1px dashed #b8cce5; border-radius: 9px; background: #fff; }
+.admin-banners__file input { max-width: 100%; color: #637995; font-size: 12px; }
+.admin-banners__file small { color: #8292a8; font-size: 10px; font-weight: 500; }
+.admin-banners__form > button { align-self: end; min-height: 42px; border: 0; border-radius: 10px; background: #0c3476; color: #fff; font: inherit; font-weight: 800; cursor: pointer; }
+.admin-banners__form > button:disabled { opacity: .55; cursor: wait; }
+.admin-banners__message { margin: 13px 0; padding: 10px 13px; border-radius: 9px; font-size: 12px; font-weight: 700; }
+.admin-banners__message.is-error { color: #a52e35; background: #fff0f1; }
+.admin-banners__message.is-success { color: #147347; background: #eaf8f1; }
+.admin-banners__list { display: grid; gap: 10px; margin-top: 16px; }
+.admin-banner { display: grid; grid-template-columns: 190px minmax(120px, 1fr) auto; align-items: center; gap: 14px; padding: 10px; border: 1px solid #e3eaf4; border-radius: 13px; background: #fff; }
+.admin-banner.is-inactive { background: #f6f7f9; }
+.admin-banner__preview { width: 190px; height: 82px; border-radius: 9px; object-fit: cover; background: #edf2f8; }
+.admin-banner__info { display: grid; gap: 4px; color: #15335f; }
+.admin-banner__info strong { font-size: 14px; }
+.admin-banner__info small { color: #72839b; font-size: 11px; }
+.admin-banner__info span { color: #168253; font-size: 11px; font-weight: 800; }
+.admin-banner.is-inactive .admin-banner__info span { color: #8290a1; }
+.admin-banner__actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+.admin-banner__actions button,.admin-banner__replace { display: inline-flex; min-height: 34px; align-items: center; justify-content: center; gap: 5px; padding: 0 10px; border: 1px solid #dbe5f1; border-radius: 8px; background: #fff; color: #315982; font: inherit; font-size: 11px; font-weight: 800; cursor: pointer; }
+.admin-banner__actions button:disabled { opacity: .45; cursor: not-allowed; }
+.admin-banner__actions .is-hide { border-color: #f0d0d0; color: #b74448; }
+.admin-banner__actions .is-show { border-color: #bee7d1; color: #168253; }
+.admin-banner__actions .is-delete { border-color: #f0d0d0; color: #b74448; }
+.admin-banner__replace { position: relative; overflow: hidden; color: #2679ce; }
+.admin-banner__replace input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+.admin-banners__empty { margin: 17px 0 0; padding: 20px; border-radius: 11px; background: #f6f8fb; color: #78889d; text-align: center; font-size: 13px; }
+.admin-banners button:focus-visible,.admin-banner__replace:focus-within { outline: 3px solid rgba(42, 130, 216, .25); outline-offset: 2px; }
+@media (max-width: 920px) { .admin-banner { grid-template-columns: 150px 1fr; } .admin-banner__preview { width: 150px; } .admin-banner__actions { grid-column: 1 / -1; justify-content: flex-start; } }
+@media (max-width: 640px) { .admin-banners { padding: 18px 14px; } .admin-banners__form { grid-template-columns: 1fr; } .admin-banner { grid-template-columns: 1fr; } .admin-banner__preview { width: 100%; height: 150px; } }
